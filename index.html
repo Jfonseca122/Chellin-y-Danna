@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sergio & Danna</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ✦ MÚSICA DE FONDO ✦ -->
+  <!-- Reemplaza "tu-cancion.mp3" con la ruta de tu archivo de audio -->
+  <audio id="bgMusic" autoplay loop>
+    <source src="./img/ytmp3free.cc_natanael-cano-mi-bello-angel-official-video-youtubemp3free.org.mp3" type="audio/mpeg" />
+    <!-- Puedes agregar más formatos: -->
+    <!-- <source src="tu-cancion.ogg" type="audio/ogg" /> -->
+  </audio>
+
+  <!-- Botón flotante de música -->
+  <button class="music-btn" id="musicBtn" title="Reproducir / Pausar música">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Música</span>
+  </button>
+
+  <!-- ✦ PARTÍCULAS DE CORAZONES ✦ -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ✦ HERO SECTION ✦ -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Una historia de amor</p>
+      <h1 class="hero-title">
+        <span class="name sergio">Sergio</span>
+        <span class="heart-symbol">❤</span>
+        <span class="name dana">Danna</span>
+      </h1>
+      <div class="milestone-badge">
+        <span class="milestone-num">2</span>
+        <span class="milestone-text">años<br>y 1 mes</span>
+        <span class="milestone-stars">✦</span>
+      </div>
+      <p class="hero-subtitle">Celebrando cada momento juntos</p>
+      <div class="scroll-hint">
+        <span>Desplázate para vivir nuestra historia</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </div>
+    <div class="hero-petals" id="heroPetals"></div>
+  </section>
+
+  <!-- ✦ FRASE PRINCIPAL DE AMOR ✦ -->
+  <section class="quote-hero">
+    <div class="quote-deco left">"</div>
+    <blockquote class="main-quote">
+      Contigo aprendí que el amor no es encontrar a alguien perfecto,<br />
+      sino ver perfectamente a alguien imperfecto.
+    </blockquote>
+    <div class="quote-deco right">"</div>
+  </section>
+
+  <!-- ✦ NUESTRA HISTORIA ✦ -->
+  <section class="story-section">
+    <div class="section-header">
+      <p class="section-tag">Nuestra historia</p>
+      <h2 class="section-title">El comienzo de todo</h2>
+    </div>
+    <div class="story-text">
+     <p> Hace <strong>2 años y 1 mes</strong>, nuestras almas encontraron su camino la una hacia la otra, y desde entonces el mundo se pintó de colores que ninguno de los dos había visto antes. <strong>Danna, tú y yo</strong> estamos construyendo juntos un amor que crece cada día, lleno de risas, complicidades, pequeños detalles que nadie más nota, y una promesa silenciosa de estar siempre el uno para el otro. </p> <p> Cada mañana a tu lado es un regalo. Cada abrazo tuyo, un hogar. Cada mirada que compartimos, toda una conversación. Hoy no solo celebramos el tiempo que ha pasado, sino la certeza de que elegí bien — y de que sigo eligiéndote cada día. </p> <p class="story-highlight"> Este día es nuestro amor, Danna. </p>
+    </div>
+  </section>
+
+  <!-- ✦ GALERÍA DE FOTOS ✦ -->
+  <section class="gallery-section">
+    <div class="section-header">
+      <p class="section-tag">Momentos</p>
+      <h2 class="section-title">Nuestros recuerdos</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- FOTO 1: Reemplaza "foto1.jpg" con la ruta de tu imagen -->
+      <div class="gallery-item item-1" data-caption="Nuestro primer capítulo ✦">
+        <div class="photo-placeholder">
+          <img src="./img/1.jpeg" alt="Foto 1 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto1.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Nuestro primer capítulo ✦</div>
+      </div>
+
+      <!-- FOTO 2 -->
+      <div class="gallery-item item-2" data-caption="Contigo, todo brilla más">
+        <div class="photo-placeholder">
+          <img src="./img/2.jpeg" alt="Foto 2 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto2.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Contigo, todo brilla más</div>
+      </div>
+
+      <!-- FOTO 3 -->
+      <div class="gallery-item item-3" data-caption="Aventuras que nunca olvidaremos">
+        <div class="photo-placeholder">
+          <img src="./img/3.jpeg" alt="Foto 3 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto3.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Aventuras que nunca olvidaremos</div>
+      </div>
+
+      <!-- FOTO 4 -->
+      <div class="gallery-item item-4" data-caption="Mi lugar favorito: a tu lado">
+        <div class="photo-placeholder">
+          <img src="./img/4.jpeg" alt="Foto 4 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto4.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Mi lugar favorito: a tu lado</div>
+      </div>
+
+      <!-- FOTO 5 -->
+      <div class="gallery-item item-5" data-caption="Dos años de sonrisas">
+        <div class="photo-placeholder">
+          <img src="./img/5.jpeg" alt="Foto 5 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto5.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Dos años de sonrisas</div>
+      </div>
+
+      <!-- FOTO 6 -->
+      <div class="gallery-item item-6" data-caption="Y muchos más por venir ❤">
+        <div class="photo-placeholder">
+          <img src="./img/6.jpeg" alt="Foto 6 - Sergio y Dana" onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder-text').style.display='flex'" />
+          <div class="placeholder-text">
+            <span>📷</span>
+            <p>Coloca aquí<br><strong>foto6.jpg</strong></p>
+          </div>
+        </div>
+        <div class="gallery-caption">Y muchos más por venir ❤</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ FRASES DE AMOR ✦ -->
+  <section class="quotes-section">
+    <div class="section-header">
+      <p class="section-tag">Palabras del corazón</p>
+      <h2 class="section-title">Lo que sentimos</h2>
+    </div>
+    <div class="quotes-grid">
+
+      <div class="quote-card card-1">
+        <div class="quote-icon">❤</div>
+        <p class="quote-text">«Eres mi calma en medio del caos, mi hogar en cualquier lugar del mundo.»</p>
+        <span class="quote-author">— Sergio para Dana</span>
+      </div>
+
+      <div class="quote-card card-2">
+        <div class="quote-icon">✦</div>
+        <p class="quote-text">«Cada vez que te miro, me enamoro de todo lo que eres y de todo lo que hacemos juntos.»</p>
+        <span class="quote-author">— Dana para Sergio</span>
+      </div>
+
+      <div class="quote-card card-3">
+        <div class="quote-icon">♡</div>
+        <p class="quote-text">«Dos años y un mes contigo han sido los más hermosos de mi vida. Y apenas empezamos.»</p>
+        <span class="quote-author">— Nosotros</span>
+      </div>
+
+      <div class="quote-card card-4">
+        <div class="quote-icon">✿</div>
+        <p class="quote-text">«Antes de ti, no sabía qué era sentirse verdaderamente completo. Ahora no me imagino sin ti.»</p>
+        <span class="quote-author">— Nuestro amor</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✦ SECCIÓN DE VIDEOS ✦ -->
+  <section class="videos-section">
+    <div class="section-header">
+      <p class="section-tag">Momentos en movimiento</p>
+      <h2 class="section-title">Nuestros videos</h2>
+    </div>
+    <div class="videos-grid">
+
+      <!-- VIDEO 1: Reemplaza "video1.mp4" con la ruta de tu video -->
+      <div class="video-wrapper">
+        <div class="video-frame">
+          <video autoplay muted loop poster="foto1.jpg">
+            <source src="./img/vide1.mp4"  type="video/mp4" />
+            <!-- <source src="video1.webm" type="video/webm" /> -->
+          </video>
+          <div class="video-placeholder" id="vp1">
+            <span>🎬</span>
+            <p>Coloca aquí<br><strong>video1.mp4</strong></p>
+          </div>
+        </div>
+        <p class="video-caption">Nuestros momentos más especiales ✦</p>
+      </div>
+
+      <!-- VIDEO 2: Reemplaza "video2.mp4" con la ruta de tu video -->
+      <div class="video-wrapper">
+        <div class="video-frame">
+          <video autoplay muted loop poster="foto2.jpg">
+            <source src="./img/vide2.mp4" type="video/mp4" />
+          </video>
+          <div class="video-placeholder" id="vp2">
+            <span>🎬</span>
+            <p>Coloca aquí<br><strong>video2.mp4</strong></p>
+          </div>
+        </div>
+        <p class="video-caption">Nuestra aventura juntos ❤</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✦ DETALLES DE AMOR — TIMELINE ✦ -->
+  <section class="timeline-section">
+    <div class="section-header">
+      <p class="section-tag">Nuestra línea del tiempo</p>
+      <h2 class="section-title">Hitos de nuestro amor</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item tl-left">
+        <div class="tl-dot">❤</div>
+        <div class="tl-content">
+          <h3>El primer encuentro</h3>
+          <p>Cuando nuestros ojos se cruzaron por primera vez, algo cambió para siempre. Ninguno de los dos lo sabía aún, pero el universo ya había decidido.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item tl-right">
+        <div class="tl-dot">✦</div>
+        <div class="tl-content">
+          <h3>La primera cita</h3>
+          <p>Los nervios, la emoción, las risas. Todo fluyó tan natural que parecía que llevábamos años conociéndonos. Esa noche fue el inicio de todo.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item tl-left">
+        <div class="tl-dot">♡</div>
+        <div class="tl-content">
+          <h3>«Te quiero»</h3>
+          <p>Las palabras más hermosas que alguien puede decir y escuchar. Tres palabras que cambiaron todo y sellaron lo que éramos y lo que seríamos.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item tl-right">
+        <div class="tl-dot">✿</div>
+        <div class="tl-content">
+          <h3>Un año juntos</h3>
+          <p>365 días llenos de aprendizaje, crecimiento y amor. Celebramos el primer año con la certeza de que cada día que pasaba, más seguros estábamos.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item tl-left">
+        <div class="tl-dot">★</div>
+        <div class="tl-content">
+          <h3>Hoy: 2 años y 1 mes</h3>
+          <p>Una celebración especial. Porque cada mes contigo merece ser festejado. Aquí estamos, más enamorados que nunca, listos para todo lo que viene.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✦ DETALLES DE AMOR ✦ -->
+  <section class="details-section">
+    <div class="section-header">
+      <p class="section-tag">Lo que nos hace únicos</p>
+      <h2 class="section-title">Pequeños grandes detalles</h2>
+    </div>
+    <div class="details-grid">
+      <div class="detail-card">
+        <div class="detail-icon">☀</div>
+        <h3>Buenos días perfectos</h3>
+        <p>Ese primer mensaje en la mañana que hace que todo empiece bien, sin importar cómo venga el día.</p>
+      </div>
+      <div class="detail-card">
+        <div class="detail-icon">🌙</div>
+        <h3>Noches de conversación</h3>
+        <p>Horas hablando de todo y de nada, porque contigo el tiempo no pesa, vuela.</p>
+      </div>
+      <div class="detail-card">
+        <div class="detail-icon">✈</div>
+        <h3>Aventuras compartidas</h3>
+        <p>Cada lugar visitado juntos se convierte en nuestro, en un recuerdo que nos pertenece solo a los dos.</p>
+      </div>
+      <div class="detail-card">
+        <div class="detail-icon">🎶</div>
+        <h3>Nuestra canción</h3>
+        <p>Esa melodía que, sin importar dónde estés, te recuerda a la otra persona al instante.</p>
+      </div>
+      <div class="detail-card">
+        <div class="detail-icon">💌</div>
+        <h3>Mensajes de amor</h3>
+        <p>Los "te pienso" inesperados, los "te extraño" sin motivo, los "te amo" de siempre.</p>
+      </div>
+      <div class="detail-card">
+        <div class="detail-icon">🤝</div>
+        <h3>El equipo perfecto</h3>
+        <p>Juntos son más fuertes. Se apoyan, se impulsan, se celebran y se cuidan sin condiciones.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ CARTA DE AMOR FINAL ✦ -->
+  <section class="letter-section">
+    <div class="letter-card">
+      <div class="letter-header">
+        <p class="letter-to">Para ti,</p>
+        <h2 class="letter-title">Una carta de amor</h2>
+      </div>
+      <div class="letter-body">
+        <p>
+          Dos años y un mes parecen mucho tiempo, pero contigo pasan como un suspiro.
+          Cada día que amanezco a tu lado —o pensando en ti— me recuerda por qué elegí amarte.
+          No fue casualidad. Fue la mejor decisión que pude tomar.
+        </p>
+        <p>
+          Has llenado mi vida de momentos que atesoraré para siempre: esas risas absurdas
+          que nadie más entendería, los silencios cómodos que no necesitan palabras, los planes
+          locos que hacemos sin saber si los cumpliremos, pero que tienen sabor a futuro.
+        </p>
+        <p>
+          Hoy celebramos este tiempo juntos con la certeza de que lo mejor está por venir.
+          Porque contigo, cada mañana es una nueva razón para sonreír.
+        </p>
+        <p class="letter-closing">
+          Con todo mi amor, siempre.
+        </p>
+      </div>
+      <div class="letter-signature">
+        <span class="sig sergio-sig">Sergio</span>
+        <span class="sig-heart">❤</span>
+        <span class="sig dana-sig">Dana</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✦ FOOTER ✦ -->
+  <footer class="site-footer">
+    <div class="footer-hearts" id="footerHearts"></div>
+    <p class="footer-names">Sergio ❤ Danna</p>
+    <p class="footer-date">Celebrando 2 años y 1 mes de amor</p>
+    <p class="footer-tagline">«Y apenas empezamos…»</p>
+  </footer>
+
+  <!-- Lightbox para fotos -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
